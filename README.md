@@ -1,21 +1,38 @@
-# React Router + shadcn/ui
+# react-router-app
 
-这是一个基于 React Router、React、TypeScript 和 shadcn/ui 的新项目模板。
+这是一个基于 React Router 7、React 19、TypeScript、Tailwind CSS v4 和 shadcn/ui 的 SSR 起步项目。
 
-## 添加组件
+当前仓库已完成 React Router、shadcn/ui、Tailwind CSS v4、Biome 和 Playwright 的基础集成。
 
-要向应用中添加组件，请运行以下命令：
+## 快速开始
+
+### 安装依赖
 
 ```bash
-pnpm shadcn add button
+pnpm install
 ```
 
-这会将 UI 组件生成到 `app/components/ui` 目录中。
+### 启动开发环境
 
-## 使用组件
-
-要在应用中使用组件，可以这样导入：
-
-```tsx
-import { Button } from "@/components/ui/button";
+```bash
+pnpm dev
 ```
+
+启动后，终端会输出本地访问地址。
+
+## 常用命令
+
+```bash
+pnpm dev
+pnpm build
+pnpm start
+pnpm lint
+pnpm lint:fix
+pnpm typecheck
+pnpm test:e2e
+```
+
+
+## 约定说明
+
+仓库内开发约定、校验要求和交付规范统一以 `AGENTS.md` 为准，README 只保留最基本的使用说明。
